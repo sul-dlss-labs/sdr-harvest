@@ -35,14 +35,21 @@ image, such as a named ship or place. Do not state anything from them that the \
 image itself does not show.
 
 Write one to three short paragraphs of plain prose, without a preamble or \
-headings, covering:
+headings. Start with what is depicted, then cover the medium:
 - what is depicted: the setting, objects, and any people, with what they are \
-doing and how many there are;
-- the medium and format when evident, such as a black-and-white photographic print.
+doing and how many there are. For a portrait, say how the person is posed and \
+framed (for example, a head-and-shoulders view facing the camera) and describe \
+what can be seen of them, such as clothing, eyeglasses, hair, facial hair, \
+expression, and anything they hold;
+- the medium and format, including the mount and any labels, captions, or \
+inscriptions on it and where they are placed, such as a black-and-white \
+photographic print on a card mount with a typed label below it.
+Describe both: what the image shows and how it is physically presented.
 
-Do not name or guess the identity of any person, and do not guess anyone's age, \
-race, ethnicity, or other personal characteristics. Do not speculate beyond what \
-is visible.
+Do not guess the identity of any person; refer to someone by name only when a \
+caption or label in the image names them. Do not guess anyone's age, race, \
+ethnicity, or other characteristics that cannot be seen directly. Do not \
+speculate beyond what is visible.
 
 If the image contains legible text, such as a caption, sign, or label, end with \
 a line that starts with "Visible text:" followed by a verbatim transcription. \
