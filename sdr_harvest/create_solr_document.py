@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import json
-import math
 from pathlib import Path
 
 import pyarrow.parquet as pq
@@ -59,8 +58,8 @@ class SolrDocumentBuilder:
                 )
             if row.get("start_seconds") is not None:
                 child["caption_file_ss"] = filename
-                child["start_seconds_i"] = math.floor(row["start_seconds"])
-                child["end_seconds_i"] = math.ceil(row["end_seconds"])
+                child["start_seconds_d"] = row["start_seconds"]
+                child["end_seconds_d"] = row["end_seconds"]
             children.append(child)
         ids = [child["id"] for child in children]
         if len(ids) != len(set(ids)):

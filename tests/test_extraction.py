@@ -827,13 +827,14 @@ class SolrDocumentBuilderTest(unittest.TestCase):
                 "_childDocuments_"
             ]
 
-            self.assertNotIn("start_seconds_i", metadata_child)
+            self.assertNotIn("start_seconds_d", metadata_child)
             self.assertNotIn("caption_file_ss", metadata_child)
             self.assertEqual(f"{DRUID}_talk_vtt_c0", caption_child["id"])
             self.assertEqual("talk.mp4", caption_child["filename_ss"])
             self.assertEqual("talk.vtt", caption_child["caption_file_ss"])
-            self.assertEqual(5, caption_child["start_seconds_i"])
-            self.assertEqual(99, caption_child["end_seconds_i"])
+            # Cue times are kept exactly, not rounded to whole seconds.
+            self.assertEqual(5.25, caption_child["start_seconds_d"])
+            self.assertEqual(98.2, caption_child["end_seconds_d"])
             self.assertNotIn("page_ss", caption_child)
             # Access follows the caption file whose text is indexed.
             self.assertTrue(caption_child["public_bsi"])
