@@ -282,7 +282,7 @@ chunk records:
 
 - `filename_ss`: the media file the captions go with
 - `caption_file_ss`: the VTT file the text came from
-- `start_seconds_i` and `end_seconds_i`: endpoints of the chunk cues, rounded up to whole seconds
+- `start_seconds_d` and `end_seconds_d`: the start of the chunk's first cue and the end of its last, in seconds, as the VTT gives them
 
 Only files whose Cocina `access.view` is `world` or `stanford` are harvested.
 Downloading `stanford` files requires a Stacks service token (generated with

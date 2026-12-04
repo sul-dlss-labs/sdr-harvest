@@ -55,7 +55,7 @@ STAGE_REGISTRY = (
     StageDefinition("extract", PDF_EXTRACT_SIGNATURE, dynamic_signature=True),
     StageDefinition("chunk", "recursive-1500-200-v4"),
     StageDefinition("embed", "gemini-embedding-2-768-retrieval-document-v2"),
-    StageDefinition("document", "nested-solr-document-v4-pages-every-chunk"),
+    StageDefinition("document", "nested-solr-document-v5-exact-cue-times"),
 )
 
 STAGES = tuple(stage.name for stage in STAGE_REGISTRY)

@@ -73,12 +73,17 @@
   <!-- Stored integers: *_ism (multi-valued, not indexed, order preserved as for *_ssm) -->
   <dynamicField name="*_ism" type="pint" indexed="false" stored="true" multiValued="true" docValues="false" />
 
+  <!-- Double fields for exact values such as caption cue times. Double, not
+       float, so values round-trip unchanged to clients that compare them. -->
+  <dynamicField name="*_d" type="pdouble" indexed="true" stored="true" />
+
   <!-- Unique Key -->
   <uniqueKey>id</uniqueKey>
 
   <!-- Field type for _version_ -->
   <fieldType name="plong" class="solr.LongPointField" docValues="true" />
   <fieldType name="pint" class="solr.IntPointField" docValues="true" />
+  <fieldType name="pdouble" class="solr.DoublePointField" docValues="true" />
 
   <!-- for hierarchical facets
      a query for Books/NonFic will match documents indexed with values like
